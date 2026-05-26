@@ -1,0 +1,22 @@
+.emoji-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  height: 140px;
+  border-radius: 10px;
+  width: 140px;
+  background-color: #ffffff30;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-bottom: 15px;
+  outline: none;
+  border: 2px solid #ffffff30;
+}
+
+.emoji-image {
+  height: 65px;
+}

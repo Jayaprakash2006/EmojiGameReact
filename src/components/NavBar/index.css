@@ -1,0 +1,45 @@
+.navbar-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff30;
+  padding-left: 80px;
+  padding-right: 80px;
+  height: 70px;
+}
+
+.navbar-left-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.navbar-right-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.game-name {
+  color: #ffffff;
+  font-size: 17px;
+}
+
+.score {
+  color: #ffffff;
+  font-size: 17px;
+  margin-right: 20px;
+}
+
+.top-score {
+  color: #ffffff;
+  font-size: 17px;
+}
